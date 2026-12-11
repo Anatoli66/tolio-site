@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/iisyifiu/public_html/
+    - /bin/cp -n ${DEPLOYPATH}index.html ${DEPLOYPATH}index-old.html
+    - /bin/cp index.html favicon.svg ${DEPLOYPATH}
+    - /bin/mkdir -p ${DEPLOYPATH}img
+    - /bin/cp img/*.webp ${DEPLOYPATH}img/
